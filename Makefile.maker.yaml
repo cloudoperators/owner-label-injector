@@ -40,7 +40,8 @@ renovate:
 reuse:
   annotations:
     - paths:
-      - .github/workflows/e2e.yaml
+      - .github/PULL_REQUEST_TEMPLATE/pull_request_template.md
+      - charts/owner-label-injector/.gitignore
       - config/**/*.yaml
       - e2e/test-chart-webhook/**/*
       - e2e/webhook/*.sh
